@@ -1,1 +1,1 @@
-# Kaori-Music-Player
+# Kaori App
